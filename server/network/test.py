@@ -1,5 +1,5 @@
-from nn.neuralnet import NeuralNetwork, load_architecture
 from mnist.loader import load_mnistdata
+from nn.neuralnet import NeuralNetwork, load_architecture
 
 model_name = "four_layers_relu"
 model_path = f"models/{model_name}"

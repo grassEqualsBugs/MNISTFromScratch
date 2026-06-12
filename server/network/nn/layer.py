@@ -1,7 +1,7 @@
-from network.nn.util import ActivationFunc, WEIGHT_INIT_MAP
-from typing_extensions import override
 import numpy as np
+from nn.util import WEIGHT_INIT_MAP, ActivationFunc
 from numpy.typing import NDArray
+from typing_extensions import override
 
 
 class InputLayer:

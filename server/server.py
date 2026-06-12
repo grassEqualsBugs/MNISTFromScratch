@@ -1,7 +1,14 @@
-from flask import Flask, jsonify, request
-from network.nn.neuralnet import NeuralNetwork, load_architecture
+import os
+import sys
+
 import numpy as np
+from flask import Flask, jsonify, request
 from scipy.ndimage import center_of_mass, shift
+
+# add the network directory to the python path
+sys.path.append(os.path.join(os.path.dirname(__file__), "network"))
+
+from nn.neuralnet import NeuralNetwork, load_architecture
 
 app = Flask(__name__)
 

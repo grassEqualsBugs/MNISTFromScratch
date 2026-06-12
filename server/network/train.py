@@ -1,10 +1,10 @@
-import numpy as np
 import os
 import time
 
-from network.nn.neuralnet import LayerSpec, NeuralNetwork
-from network.nn.util import ReLU, Softmax
+import numpy as np
 from mnist.loader import load_mnistdata
+from nn.neuralnet import LayerSpec, NeuralNetwork
+from nn.util import ReLU, Softmax
 
 model_name = "four_layers_relu"
 model_path = f"models/{model_name}"

@@ -1,17 +1,17 @@
-from typing import Union
-from typing_extensions import override
-from numpy.typing import NDArray
-import numpy as np
 import json
+from typing import Union
 
-from network.nn.layer import InputLayer, Layer
-from network.nn.util import (
-    ActivationFunc,
-    activation_func_deriv,
+import numpy as np
+from nn.layer import InputLayer, Layer
+from nn.util import (
     ACTIVATION_MAP,
     COST_MAP,
+    ActivationFunc,
     Softmax,
+    activation_func_deriv,
 )
+from numpy.typing import NDArray
+from typing_extensions import override
 
 LayerSpec = list[tuple[int, Union[ActivationFunc, None]]]
 
