@@ -1,13 +1,6 @@
 # MNIST from Scratch
 
-## Description
-
-A simple web application that implements a neural network from scratch to recognize handwritten digits from the MNIST dataset. It features a React frontend with a canvas for user input and a Python/Flask/NumPy backend for the neural network logic.
-
-## Frameworks & Libraries
-
-*   **Frontend:** React, JavaScript
-*   **Backend:** Python, Flask, NumPy
+This project implements a neural network from scratch to recognize handwritten digits from the MNIST dataset. It features a React frontend for users to draw digits and a NumPy backend for the neural network logic.
 
 ## How to Run Locally
 
@@ -50,7 +43,7 @@ To run this project, you will need to run the backend server and the frontend ap
     ```
     The backend server will start on `http://localhost:3001`.
 
-### Frontend (React App)
+### Frontend
 
 1.  **Navigate to the client directory in a new terminal:**
     ```bash
