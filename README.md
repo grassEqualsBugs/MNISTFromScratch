@@ -1,12 +1,12 @@
 # MNIST from Scratch
 
-This project implements a neural network from scratch to recognize handwritten digits from the MNIST dataset. It uses a React frontend for users to draw digits and a NumPy backend for the neural network logic.
+This project implements a neural network from scratch to recognize handwritten digits from the MNIST dataset. It uses a React frontend for users to draw digits and a NumPy backend for the neural network.
 
 ## How to Run Locally
 
 To run this project, you will need to run the backend server and the frontend application in two separate terminals.
 
-### Backend (Flask Server)
+### Backend
 
 1.  Navigate to the server directory:
     ```bash
